@@ -1,0 +1,97 @@
+JSON DE USUARIO NO ALUMNO
+{
+  "usuario": {
+    "id": 1,
+    "mail": "simple@correo.com",
+    "alias": "usuarioSimple",
+    "contraseña": "hashed_or_encrypted_password",
+    "alumno": null
+  }
+}
+
+JSON DE USUARIO ALUMNO EJEMPLO
+{
+  "usuario": {
+    "id": 456,
+    "mail": "usuario@correo.com",
+    "alias": "cocinero123",
+    "contraseña": "hashed_or_encrypted_password",
+    "alumno": {
+      "numeroTarjeta": "1234 5678 9012 3456",
+      "medioPago": "crédito",
+      "marca": "Visa",
+      "titular": "Juan Pérez",
+      "ccv": "123",
+      "dni": "12345678",
+      "edad": 25,
+      "fotoDniFrente": "https://miapi.com/uploads/dni_frente.jpg",
+      "fotoDniDorso": "https://miapi.com/uploads/dni_dorso.jpg",
+      "numeroTramite": "987654321"
+    }
+  }
+}
+
+
+
+JSON DE RECETA EJEMPLO
+{
+  "receta": {
+    "id": 123,
+    "nombre": "Milanesa con papas fritas",
+    "foto": "https://miapi.com/images/milanesa_papas.jpg",
+    "tipo": "Empanizado de carne",
+    "descripcion": "Milanesas tiernas con papas fritas. Ideal para la familia",
+    "ingredientes": [
+      {
+        "nombre": "Huevos",
+        "unidad": "unidad",
+        "cantidadBase": 3
+      },
+      {
+        "nombre": "Bola de lomo",
+        "unidad": "kg",
+        "cantidadBase": 2
+      },
+      {
+        "nombre": "Pan rallado",
+        "unidad": "gr",
+        "cantidadBase": 200
+      }
+    ],
+    "reseñas": [
+      {
+        "valoracion": 8,
+        "usuario": "Juan Pérez",
+        "descripcion": "Muy rica y fácil de preparar."
+      },
+      {
+        "valoracion": 10,
+        "usuario": "Ana Gómez",
+        "descripcion": "Perfecta para la familia, a todos les encantó."
+      }
+    ]
+  }
+}
+
+JSON CURSO EJEMPLO
+
+{
+  "curso": {
+    "id": 101,
+    "nombre": "Curso de Cocina Italiana",
+    "modalidad": "presencial",               
+    "dias": ["Lunes", "Miércoles"],          
+    "horario": "18:00 - 20:00",             
+    "duracion": {
+      "fechaInicio": "2025-06-15", 
+      "fechaFin": "2025-09-15"
+    },
+    "sedes": [                              
+      "Sede Palermo, Buenos Aires",
+      "Sede Recoleta, Buenos Aires"
+    ],
+    "descripcion": "Aprendé las mejores recetas tradicionales italianas de la mano de chefs expertos.",
+    "precioFinal": 45000                    
+  }
+}
+
